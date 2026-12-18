@@ -1,0 +1,10 @@
+[Unit]
+Description=Run ATLAS synthetic check daily at 18:00 India time
+
+[Timer]
+OnCalendar=*-*-* 18:00:00 Asia/Kolkata
+Persistent=true
+Unit=atlas-daily-soak.service
+
+[Install]
+WantedBy=timers.target

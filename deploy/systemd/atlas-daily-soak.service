@@ -1,0 +1,7 @@
+[Unit]
+Description=ATLAS synthetic daily paper reliability check
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/tradeng
+ExecStart=/usr/bin/python3 -m atlas daily-soak --output data/week-soak
