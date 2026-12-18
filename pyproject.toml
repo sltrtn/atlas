@@ -1,7 +1,7 @@
 [project]
 name = "atlas-trading"
 version = "0.1.0"
-description = "ATLAS paper-only research foundation"
+description = "ATLAS: Autonomous Trading, Learning, Analysis & Snacks — paper-only trading engine"
 requires-python = ">=3.12"
 dependencies = []
 

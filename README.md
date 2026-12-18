@@ -1,5 +1,7 @@
 # ATLAS
 
+**Autonomous Trading, Learning, Analysis & Snacks** — a paper-first trading engine. The snacks are aspirational; the risk checks are mandatory.
+
 ATLAS is a modular financial intelligence and trading platform under construction. The first market scope is Indian cash equities and ETFs. A runnable, standard-library **engineering validation** model now imports a permissioned single-instrument EOD CSV, runs a deterministic momentum baseline against buy-and-hold, applies paper risk policy, and stores paper intents/fills in SQLite. It has no market feed, broker integration, real-money order capability, or performance claim. No live trading is enabled.
 
 ## Run the working model
